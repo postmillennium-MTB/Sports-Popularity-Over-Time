@@ -83,3 +83,11 @@ npx esbuild entry.jsx --bundle --minify --loader:.jsx=jsx --jsx=automatic --outf
 The resulting `bundle.js` is then wrapped in a minimal HTML shell (a `<div id="root">` plus one inline `<script>` tag) to produce the final single-file output.
 
 If you don't have the `entry.jsx` source file, ask Claude to reconstruct it from the shipped HTML, or request that changes be made and rebundled in a fresh session — provide the specific change and reference this README for context on the project's structure and conventions.
+
+## License
+
+Copyright (c) 2026 Post Millennium Renaissance (https://www.postmillenniumrenaissance.com).
+
+Released under the [PolyForm Noncommercial License 1.0.0](LICENSE). In short: free to use, copy, modify and share for any noncommercial purpose, including personal use, research, education, and use by charities, environmental-protection organizations and government institutions. Commercial use needs a separate license; ask through postmillenniumrenaissance.com. Copies must keep the `Required Notice:` line in `LICENSE`. The license text controls over this summary.
+
+Facts, figures and quotations taken from third-party studies and sources remain the property of their authors. This license covers only this project's own code, selection and arrangement of material, and original text. Third-party components keep their own licenses.
