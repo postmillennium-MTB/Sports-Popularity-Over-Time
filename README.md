@@ -13,7 +13,7 @@ An interactive chart comparing the rise and fall of 17 individual (non-team) spo
 - **Pairs tab** — five preset head-to-head comparisons (Skateboarding vs. Rollerblading, Tennis vs. Pickleball, BMX vs. Mountain Bike, Golf vs. Disc Golf, Skiing vs. Snowboarding) with peak values, current values, and the crossover year where one overtakes the other.
 - **Two data modes:**
   - **Search Interest** (2004–2024) — relative search volume, indexed so golf's ~2000 Tiger Woods–era peak = 100. Limited to the Google Trends era.
-  - **Estimated Participants** (1980–2024) — millions of US participants per year. This is the one that captures the pre-internet history search data can't: BMX's 1985 peak, rollerblading's 1996 boom, racquetball's 1980 high point.
+  - **Estimated Participants** (1980–2024) — millions of US participants per year. This is the one that captures the pre-internet history search data can't: rollerblading's 1998 peak, racquetball's long slide, mountain biking's 1990s boom.
 - **Play controls** — Play/Pause, Reset, three speeds (Slow/Med/Fast), and a scrubber bar you can tap or drag to jump to any year directly.
 - **Four color themes**, switchable via buttons at the top:
 
@@ -35,40 +35,51 @@ Opens in the **St Thomas** theme, **Estimated Participants** mode, with **Pickle
 
 Values are curated estimates, not a live data feed — the tool has no network calls of any kind. They're built by interpolating between a set of "anchor years" pulled from published sources:
 
-- **SFIA (Sports & Fitness Industry Association) Topline Participation Reports**
-- **NSGA (National Sporting Goods Association)** historical surveys
-- Sport federation data (PDGA for disc golf, NSAA for snowsports, etc.)
+- **SGMA Superstudy of Sports Participation**, 1987–2005 (SGMA later became SFIA)
+- **SFIA (Sports & Fitness Industry Association) Topline Participation Reports**, 2007 on
 - Google Trends benchmarks (search interest mode only)
 
-Notable confirmed figures baked into the data:
-- Racquetball peaked at ~12M US players in **1980**.
-- Tennis was ~30M players in 1980, crashed to ~11M by 1995 (aerobics/racquetball competition), then recovered to ~17–18M.
-- Rollerblading peaked at ~18M participants around **1996–97**, then collapsed within a decade.
-- Snowboarding reached 7.2M in 2000, held between about 6M and 8M for two decades, then rose to 9.8M in 2023–24 (and 10.6M in 2025–26, past the end of the chart). See "Snowboarding sources" below.
-- Mountain biking sits around 7M (2007) to 9M (recent years) per SFIA — a much smaller number than early inflated drafts of this tool used.
-- Pickleball reached **19.8M** US participants in 2024 (SFIA 2025 Topline Report), up over 300% in three years.
-- Skiing uses the broader "participated at least once" basis (~15M) the same basis as the snowboarding figures.
+### Participation sources (checked December 2026)
 
-### Snowboarding sources (checked December 2026)
+**The rule:** a point is a count of Americans **aged 6 and older who took part at least once** in the year. Surveys that count differently are not mixed in: NSGA counts people 7 and older who took part at least twice, and older tennis and golf industry counts start at age 5 or 12.
 
-Every anchor counts Americans **aged 6 and older who rode at least once** in the year or season. A winter season is plotted at the year it ends.
+Millions. *Italics* are estimates: no matching survey was found.
 
-| Anchor | Millions | Source |
-|---|---|---|
-| 1980, 1985 | 0, 0.1 | Estimate; no survey found |
-| 1990 | 2.1 | SGMA Superstudy (2,116,000) |
-| 1995 | 3.7 | Interpolated between Superstudy 1993 (2,567,000) and 1998 (5,461,000) |
-| 2000 | 7.2 | SGMA Superstudy (7,151,000) |
-| 2005 | 7.3 | SGMA Superstudy (7,304,000) |
-| 2010 | 7.8 | SGMA/SFIA Topline, 2009/10 season (7,809,000) |
-| 2015 | 7.7 | Physical Activity Council, 2014/15 season (7,676,000) |
-| 2020 | 7.9 | Physical Activity Council and SIA, 2019/20 season (7,885,000) |
-| 2024 | 9.8 | SIA Participation Study, 2023/24 season, as reported by the Colorado Sun |
+| Sport | 1980 | 1985 | 1987 | 1990 | 1993 | 1998 | 2000 | 2005 | 2010 | 2015 | 2020 | 2024 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Golf (on a course) | *18* | *22* | 26.3 | 28.9 | 28.6 | 30.0 | 30.4 | 25.7 | 26.1 | 24.1 | 24.8 | 28.1 |
+| Tennis | *30* | *22* | 21.1 | 21.7 | 19.3 | 16.9 | 16.6 | 18.3 | 18.7 | 18.0 | 21.6 | 25.7 |
+| Racquetball | *12* | *12* | 10.4 | 9.2 | 7.4 | 5.9 | 5.2 | 4.9 | 4.6 | 3.9 | 3.4 | 3.6 |
+| Squash | *0.3* | *0.4* | *0.4* | *0.5* | *0.4* | 0.3 | 0.4 | 0.3 (2004) | 1.0 | 1.7 | 1.2 | 1.4 |
+| Pickleball | *0* | *0* | *0* | *0* | *0* | *0* | *0* | *0.05* | *0.1* | 2.5 | 4.2 | 19.8 |
+| Skateboarding | *6* | *10* | 10.9 | 9.3 | 5.4 | 7.2 | 11.6 | 11.4 | 7.1 | 6.4 | 8.9 | 9.3 |
+| Rollerblading | *0* | *0.5* | *2.2* | 4.7 | 13.7 | 32.0 | 29.0 | 16.5 | 8.1 | 6.0 | 4.9 | 5.6 |
+| BMX | *3* | *7* | *5.8* | *4* | *4* | *4* | 4.0 | 2.5 | 2.1 | 2.7 | 3.9 | 4.7 |
+| Mountain bike | *0.2* | *1.5* | 1.5 | 4.1 | 7.4 | 8.6 | 7.9 | 6.5 | 7.2 | 8.3 | 9.0 | 9.2 |
+| Snowboarding | *0* | *0.1* | *0.9* | 2.1 | 2.6 | 5.5 | 7.2 | 7.3 | 7.8 | 7.7 | 7.9 | 9.8 |
+| Skiing | *15* | *17* | 17.7 | 18.2 | 17.6 | 14.8 | 14.7 | 12.0 | 12.7 | 15.3 | 14.3 | 13.3 |
+| Trail running | *0.5* | *0.8* | *0.9* | *1* | *2.6* | 5.2 | 5.2 | 6.2 | 5.0 | 8.1 | 11.9 | 16.2 |
+| Rock climbing | *0.2* | *0.4* | *0.6* | *0.8* | *2.3* | 4.7 | 6.1 | 8.9 | 4.5 | 4.7 | 5.5 | 6.3 |
+| Padel, disc golf, gravel, cyclocross | | | | | | | | | | | | *all estimates* |
 
-- The survey changed in 2007, from the Superstudy to the Physical Activity Council's online survey, so compare across that line with care.
-- **The old "8.2M in 2001–02" was the wrong decade.** 8.2M is the 2010–11 season, as first published by the Outdoor Foundation and SIA (8,196,000). The SFIA edition of the same survey gives 7.9M for that season, and this chart follows the SFIA edition.
-- **No source was found for the old 7.8M in 2005 or 5.8M in 2023–24**, so both are gone.
-- NSGA's snowboarding numbers run lower (6.6M in 2004, 4.3M in 2012) because they count only people aged 7 and older who rode at least twice. They are not mixed in here.
+**Where each column comes from**
+
+- **1987–2005:** Superstudy trend table, reprinted in [Sports Participation and Attendance](https://www.encyclopedia.com/sports/news-wires-white-papers-and-books/sports-participation-and-attendance) (Encyclopedia.com).
+- **2010:** [SGMA 2012 Topline report](https://s3.amazonaws.com/ustaassets/assets/1/15/sgma_research_2012_participation_topline_report.pdf). Skiing and snowboarding are the 2009/10 season.
+- **2015:** SFIA 2016 figures reprinted in the [City of Ithaca trends report](https://cityofithacany.gov/DocumentCenter/View/7563/Demographics--Trends-Technical-Report). Skiing and snowboarding: [Outdoor Foundation 2022 report](https://outdoorindustry.org/wp-content/uploads/2015/03/2022-Outdoor-Participation-Trends-Report.pdf).
+- **2020:** [SFIA 2022 Topline report](https://www.usta.com/content/dam/usta/sections/intermountain/districts/colorado/pdfs/sfia-reports/2022-sfia-topline.pdf).
+- **2024:** SFIA 2025 figures reprinted in the [Clark County, Nevada parks plan](https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:2e3b196e-0b2c-4607-bd18-bacc163a0054/original/as/Clark-County-Parks-and-Recreation-Strategic-Plan-Final-Draft-with-Appendix-A-and-CIP-Lists-10_8_25.pdf). Skiing and snowboarding are SIA's 2023/24 season, as reported by the [Colorado Sun](https://coloradosun.com/2024/10/03/outsider-20241003/).
+
+**What to watch for**
+
+- **The survey changed in 2007**, from the Superstudy to an online panel, so part of any jump between 2005 and 2010 can come from the change. Climbing (8.9M to 4.5M) and rollerblading (16.5M to 8.1M) show it most.
+- **Skiing** is downhill only through 2005, and downhill, freeski and telemark together from 2010.
+- **Climbing** is artificial-wall climbing through 2005, indoor, sport and bouldering together in 2010 and 2015, and indoor only from 2020, when the survey split them.
+- **Trail running in 2024** is SFIA's 16.2M. The Outdoor Foundation's 2025 report says 15.1M.
+- **Padel:** SFIA first counted it in 2025, at 1.07M. The 1.0M for 2024 is an estimate just under that.
+- **Disc golf:** no national survey found. One 2024 estimate puts it at 5.0 to 6.7M, below the 9.5M drawn here.
+- **Cyclocross and gravel:** no national survey found. CrossResults logged about 187,000 US cyclocross race results in 2015, its peak, so the 1.1M drawn here looks high unless most people never raced.
+- **Snowboarding:** 8.2M, often quoted as the peak, is the 2010–11 season as first published by the Outdoor Foundation and SIA. The SFIA edition gives 7.9M for that season, and this chart follows SFIA. The record is 10.6M in 2025–26, past the end of the chart.
 
 Treat all values as **directionally accurate trend shapes**, not precise annual counts — especially for years before ~2000, where published year-by-year data is thinner. The "About the data" button inside the tool (ℹ️ icon, top right) shows this same summary to anyone viewing the page.
 
