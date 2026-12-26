@@ -44,10 +44,31 @@ Notable confirmed figures baked into the data:
 - Racquetball peaked at ~12M US players in **1980**.
 - Tennis was ~30M players in 1980, crashed to ~11M by 1995 (aerobics/racquetball competition), then recovered to ~17–18M.
 - Rollerblading peaked at ~18M participants around **1996–97**, then collapsed within a decade.
-- Snowboarding peaked at ~8.2M in **2001–02**, declining to ~5.8M by 2023–24.
+- Snowboarding reached 7.2M in 2000, held between about 6M and 8M for two decades, then rose to 9.8M in 2023–24 (and 10.6M in 2025–26, past the end of the chart). See "Snowboarding sources" below.
 - Mountain biking sits around 7M (2007) to 9M (recent years) per SFIA — a much smaller number than early inflated drafts of this tool used.
 - Pickleball reached **19.8M** US participants in 2024 (SFIA 2025 Topline Report), up over 300% in three years.
-- Skiing uses the broader "participated at least once" basis (~15M) to stay directly comparable with the snowboarding figures, which use the same basis.
+- Skiing uses the broader "participated at least once" basis (~15M) the same basis as the snowboarding figures.
+
+### Snowboarding sources (checked December 2026)
+
+Every anchor counts Americans **aged 6 and older who rode at least once** in the year or season. A winter season is plotted at the year it ends.
+
+| Anchor | Millions | Source |
+|---|---|---|
+| 1980, 1985 | 0, 0.1 | Estimate; no survey found |
+| 1990 | 2.1 | SGMA Superstudy (2,116,000) |
+| 1995 | 3.7 | Interpolated between Superstudy 1993 (2,567,000) and 1998 (5,461,000) |
+| 2000 | 7.2 | SGMA Superstudy (7,151,000) |
+| 2005 | 7.3 | SGMA Superstudy (7,304,000) |
+| 2010 | 7.8 | SGMA/SFIA Topline, 2009/10 season (7,809,000) |
+| 2015 | 7.7 | Physical Activity Council, 2014/15 season (7,676,000) |
+| 2020 | 7.9 | Physical Activity Council and SIA, 2019/20 season (7,885,000) |
+| 2024 | 9.8 | SIA Participation Study, 2023/24 season, as reported by the Colorado Sun |
+
+- The survey changed in 2007, from the Superstudy to the Physical Activity Council's online survey, so compare across that line with care.
+- **The old "8.2M in 2001–02" was the wrong decade.** 8.2M is the 2010–11 season, as first published by the Outdoor Foundation and SIA (8,196,000). The SFIA edition of the same survey gives 7.9M for that season, and this chart follows the SFIA edition.
+- **No source was found for the old 7.8M in 2005 or 5.8M in 2023–24**, so both are gone.
+- NSGA's snowboarding numbers run lower (6.6M in 2004, 4.3M in 2012) because they count only people aged 7 and older who rode at least twice. They are not mixed in here.
 
 Treat all values as **directionally accurate trend shapes**, not precise annual counts — especially for years before ~2000, where published year-by-year data is thinner. The "About the data" button inside the tool (ℹ️ icon, top right) shows this same summary to anyone viewing the page.
 
