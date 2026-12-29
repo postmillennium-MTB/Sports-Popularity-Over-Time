@@ -115,3 +115,9 @@ npx esbuild entry.jsx --bundle --minify --loader:.jsx=jsx --jsx=automatic --outf
 The resulting `bundle.js` is then wrapped in a minimal HTML shell (a `<div id="root">` plus one inline `<script>` tag) to produce the final single-file output.
 
 If you don't have the `entry.jsx` source file, ask Claude to reconstruct it from the shipped HTML, or request that changes be made and rebundled in a fresh session — provide the specific change and reference this README for context on the project's structure and conventions.
+
+## License
+
+© 2026 Post Millennium Renaissance. All rights reserved. Patent documents and third-party images are not covered.
+
+Code, data, studies and images by others stay with their owners, under their own licenses. See [LICENSE](LICENSE).
